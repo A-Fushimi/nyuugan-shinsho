@@ -146,8 +146,10 @@
         "result": "✅ VIKTORIA-1 Study 2に基づく申請。審査終了目標日は2027/6/25。承認されればPIK3CA変異の有無を問わず使用可能に"
       },
       {
-        "text": "Giredestrant lidERA（術後）FDA承認判断（11/30、優先審査）",
-        "generic": "giredestrant"
+        "text": "🆕🇺🇸 Wilserdly（ギレデストラント）lidERA 術後療法 FDA承認（11/23）",
+        "generic": "giredestrant",
+        "result": "✅ 再発リスク中〜高リスクのER+/HER2- 早期乳がん（Stage I-III）の術後単剤療法として承認（審査終了目標日 11/30 より前倒し）。標準内分泌療法と比べ浸潤性疾患の再発または死亡リスクを30%低下（HR 0.70）。早期乳がんで20年以上ぶりの新しい内分泌療法",
+        "isNew": true
       },
       {
         "text": "ESMO 2026（10/23-27、マドリード）: NATALEE 6年OS、KEYNOTE-B49、postMONARCH最終OS等",

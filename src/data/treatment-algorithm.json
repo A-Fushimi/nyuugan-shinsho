@@ -240,7 +240,7 @@
           {
             "drug": "ギレデストラント",
             "trial": "evERA/lidERA",
-            "note": "経口SERD。everolimus併用でESR1変異例に2026/11 FDA承認（evERA）。術後（lidERA）はFDA審査中。persevERA（1L）は主要EP未達",
+            "note": "経口SERD。everolimus併用でESR1変異例に2026/11 FDA承認（evERA）。術後単剤（lidERA）も2026/11 FDA承認。日本は申請中（2026/5）。persevERA（1L）は主要EP未達",
             "phase": "Ph III ✓",
             "color": "amber",
             "trialUrl": "https://clinicaltrials.gov/study/NCT05306340",
