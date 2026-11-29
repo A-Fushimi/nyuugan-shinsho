@@ -81,6 +81,14 @@
   },
   {
     "cat": "development",
+    "name": "ギレデストラント（giredestrant）",
+    "generic": "giredestrant",
+    "sub": "HR+/HER2- EBC 術後（lidERA）・MBC（evERA）",
+    "status": "🆕 2026/5 申請中（中外製薬）。米国では2026/11に両適応で承認",
+    "color": "#eab308"
+  },
+  {
+    "cat": "development",
     "name": "イナボリシブ（inavolisib）",
     "generic": "inavolisib",
     "sub": "HR+/HER2- PIK3CAm MBC 1L",

@@ -715,15 +715,15 @@
     },
     "us": {
       "s": "ok",
-      "t": "Wilserdly 承認（2026/11/16）: everolimus併用でESR1変異 ER+/HER2- 進行・再発乳がん（内分泌療法中・後の増悪、evERA）。コンパニオン診断 FoundationOne Liquid CDx。lidERA（術後）は優先審査中（PDUFA 11/30/2026）"
+      "t": "Wilserdly 承認（2026/11/16）: everolimus併用でESR1変異 ER+/HER2- 進行・再発乳がん（内分泌療法中・後の増悪、evERA）。コンパニオン診断 FoundationOne Liquid CDx。🆕 術後単剤も承認（2026/11/23、lidERA）: 再発リスク中〜高リスクのER+/HER2- 早期乳がん（Stage I-III）、30mg 1日1回・5年間。審査終了目標日（11/30）より前倒しの承認"
     },
     "eu": {
       "s": "rev",
       "t": "EMA申請中"
     },
     "jp": {
-      "s": "dev",
-      "t": "中外製薬開発中。FDA承認後日本申請見込み"
+      "s": "rev",
+      "t": "中外製薬が2026/5に国内申請（術後療法、および手術不能・再発乳癌）。審査中"
     },
     "studies": [
       {
@@ -764,7 +764,7 @@
         "pop": "HR+/HER2- EBC 術後",
         "arm": "giredestrant",
         "ctrl": "SoC ET（AI or tamoxifen）",
-        "res": "3y iDFS 92.4% vs 89.6% (HR 0.70)",
+        "res": "3y iDFS 92.4% vs 89.6% (HR 0.70, 95%CI 0.57-0.87)。2026/11/23 FDA承認",
         "st": "pos",
         "pr": "SABCS 2025"
       },
@@ -789,7 +789,7 @@
         "pr": "readout 2027"
       }
     ],
-    "next": "🇺🇸 evERAで2026/11/16 FDA承認（審査終了目標日より約4週早い）。lidERA（術後）のFDA承認判断 11/30/2026。pionERA 2027年"
+    "next": "🇺🇸 evERA（11/16）に続き lidERA（術後）でも2026/11/23 FDA承認。🇯🇵 国内申請中（2026/5）。pionERA 2027年"
   },
   {
     "id": 9,
