@@ -2518,5 +2518,13 @@
   "gnews:ae65cc189bc63281": {
     "decision": "discard",
     "date": "2026-11-25"
+  },
+  "gnews:b49a5a1fe23cf426": {
+    "decision": "accept",
+    "date": "2026-12-02"
+  },
+  "gnews:ce93bb96dd7d086f": {
+    "decision": "accept",
+    "date": "2026-12-02"
   }
 }

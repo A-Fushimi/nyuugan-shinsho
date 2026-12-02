@@ -1,0 +1,188 @@
+[
+  {
+    "item": {
+      "id": "gnews:b49a5a1fe23cf426",
+      "source": "gnews",
+      "title": "「飲む乳がん薬」米FDA承認…100兆ウォン市場へ新薬続々",
+      "body": "「飲む乳がん薬」米FDA承認…100兆ウォン市場へ新薬続々 &nbsp;&nbsp; 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkk2WmRvOGFTcTFqbldScEx6UFBDclRldG95blBCLVZMRzRfa3JxbTlkMmI1dE0zSVVSaXZmSUlBV19PUDVIdU1Gb05OX19GMXQ5aVhJcGpydVUtUW94SHJNX2ZlMDI4NWlxSzZEMXRDbHo4b3JuLVp2YUZMc2RtaA?oc=5",
+      "date": "2026-11-25",
+      "meta": {
+        "publisher": "조선일보",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.95
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_us",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 1,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.92,
+        "confidence": 0.91,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.02,
+          "1": 0.04,
+          "2": 0.93,
+          "3": 0.01
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.93,
+        "probabilities": {
+          "hr_pos": 0.05,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0.01,
+          "multiple": 0,
+          "unspecified": 0.94
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.99,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0.01,
+          "both": 0,
+          "unspecified": 0.99
+        }
+      }
+    },
+    "decision": "accept",
+    "priority": 1.92,
+    "reasons": [
+      "影響度が高い (impact 1.92)"
+    ],
+    "tags": {
+      "category": "approval_us",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1416,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:ce93bb96dd7d086f",
+      "source": "gnews",
+      "title": "FDAが乳がん治療のための新たなホルモン剤を承認。",
+      "body": "FDAが乳がん治療のための新たなホルモン剤を承認。 &nbsp;&nbsp; Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVzRLaXdxTld0LXZwZi04RWNNNnBhX0gySkRzUmtlR0ZZX2tFMEMxN2o3bXV0MnBCU2JKU3YyZmpHQ1IzN2VobUFDdnN1cjBEb3ZwNVdFbHJibVZKR19XWGNZeDJKVlJyMEctSjZnZG8tLUhOZjRiQ1Q2TnlmZkZwRFdERXk?oc=5",
+      "date": "2026-11-26",
+      "meta": {
+        "publisher": "Vietnam.vn",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.96
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_us",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 1,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.86,
+        "confidence": 0.86,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.05,
+          "1": 0.04,
+          "2": 0.91,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.94,
+        "probabilities": {
+          "hr_pos": 0.05,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0,
+          "multiple": 0,
+          "unspecified": 0.95
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 1
+        }
+      }
+    },
+    "decision": "accept",
+    "priority": 1.86,
+    "reasons": [
+      "影響度が高い (impact 1.86)"
+    ],
+    "tags": {
+      "category": "approval_us",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1406,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  }
+]
