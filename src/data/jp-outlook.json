@@ -56,6 +56,14 @@
     "color": "#2563eb"
   },
   {
+    "cat": "expansion",
+    "name": "トロデルビ（sacituzumab govitecan）",
+    "generic": "sacituzumab govitecan",
+    "sub": "TNBC 1L MBC（IO不適：単剤／PD-L1陽性：キイトルーダ併用）",
+    "status": "🆕 2026/11/30 医薬品第二部会を通過（2026/2・4申請、ASCENT-03/04）。正式承認待ち",
+    "color": "#2563eb"
+  },
+  {
     "cat": "new",
     "name": "ダトロウェイ（Dato-DXd）",
     "generic": "datopotamab deruxtecan",
