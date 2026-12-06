@@ -203,6 +203,27 @@
     "regulatory": null
   },
   {
+    "drug": "palazestrant",
+    "trial": "OPERA-01",
+    "ph": "III",
+    "sub": "HR+/HER2-",
+    "pop": "ER+/HER2- 進行・再発乳がん 2-3次治療（CDK4/6阻害薬を含む内分泌療法後）",
+    "arm": "palazestrant 90mg 1日1回（単剤）",
+    "ctrl": "医師選択の標準内分泌療法",
+    "ep": "PFS（BICR、ESR1変異例と変異非検出例でそれぞれ評価する二重主要評価項目）",
+    "ep2": "OS（主要な副次評価項目）、ORR、安全性",
+    "st": "run",
+    "readout": 2027.1,
+    "nct": "NCT06016738",
+    "note": "Olema Oncology。経口の完全ER拮抗薬（CERAN）兼SERD。登録完了、トップライン結果は2027年第1四半期予定（2026年秋から延期）",
+    "resultRef": "Future Oncol 2026（試験デザイン）",
+    "resultUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12802986/",
+    "primaryEndpoint": "PFS",
+    "regulatory": null,
+    "fpi": null,
+    "lpi": null
+  },
+  {
     "drug": "vepdegestrant",
     "trial": "VERITAC-2",
     "ph": "III",
