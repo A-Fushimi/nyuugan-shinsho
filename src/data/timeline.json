@@ -220,8 +220,12 @@
     "resultUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12802986/",
     "primaryEndpoint": "PFS",
     "regulatory": null,
-    "fpi": null,
-    "lpi": null
+    "fpi": 2023.833,
+    "lpi": null,
+    "enrollment": "ACTIVE_NOT_RECRUITING",
+    "enrollmentTarget": 510,
+    "pcd": "2026-10",
+    "scd": "2028-02"
   },
   {
     "drug": "vepdegestrant",
