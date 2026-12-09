@@ -2526,5 +2526,33 @@
   "gnews:ce93bb96dd7d086f": {
     "decision": "accept",
     "date": "2026-12-02"
+  },
+  "gnews:b9bdf721da9cbd04": {
+    "decision": "accept",
+    "date": "2026-12-09"
+  },
+  "gnews:9123bf5a847c5b7a": {
+    "decision": "discard",
+    "date": "2026-12-09"
+  },
+  "gnews:dab5b640a806c54e": {
+    "decision": "review",
+    "date": "2026-12-09"
+  },
+  "gnews:22e1f3f1dd9d9886": {
+    "decision": "discard",
+    "date": "2026-12-09"
+  },
+  "gnews:050629559383e60b": {
+    "decision": "discard",
+    "date": "2026-12-09"
+  },
+  "gnews:9f2beecdbfae960f": {
+    "decision": "review",
+    "date": "2026-12-09"
+  },
+  "gnews:60cfd3a67335656e": {
+    "decision": "review",
+    "date": "2026-12-09"
   }
 }

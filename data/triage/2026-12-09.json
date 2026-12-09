@@ -1,0 +1,653 @@
+[
+  {
+    "item": {
+      "id": "gnews:b9bdf721da9cbd04",
+      "source": "gnews",
+      "title": "初期乳がん患者向け新薬、米国で承認…「ブロックバスター」候補",
+      "body": "初期乳がん患者向け新薬、米国で承認…「ブロックバスター」候補 &nbsp;&nbsp; 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOENsVS1fclhZYWRQdjZ4YmFQWG5QNl8wRmJzQlJXLVFrLVlELWo5a1dEcWdIY0hHSVNKcGl0T2QzNExQdWd4V0pXSWZHUzRfUTlsU2J1QVBPWkkzMUlvSndQazB4NTZfbUtZbHBzMl9kbV8xalpoWXQwN3F5aC1haA?oc=5",
+      "date": "2026-12-08",
+      "meta": {
+        "publisher": "조선일보",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.96
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_us",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 1,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.98,
+        "confidence": 0.97,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.01,
+          "1": 0.01,
+          "2": 0.98,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.95,
+        "probabilities": {
+          "hr_pos": 0.02,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0.02,
+          "multiple": 0,
+          "unspecified": 0.96
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "early",
+        "confidence": 0.99,
+        "probabilities": {
+          "early": 0.99,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 0.01
+        }
+      }
+    },
+    "decision": "accept",
+    "priority": 1.98,
+    "reasons": [
+      "影響度が高い (impact 1.98)"
+    ],
+    "tags": {
+      "category": "approval_us",
+      "subtype": "unspecified",
+      "setting": "early"
+    },
+    "usage": {
+      "input_tokens": 1422,
+      "output_tokens": 236
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:9123bf5a847c5b7a",
+      "source": "gnews",
+      "title": "米セルキュイティCEOブライアン・サリバン氏、レブトルピクの乳がんハザード比は過去最低水準と語る 上市は10万ドル患者2件の治験費用を賄う必要",
+      "body": "米セルキュイティCEOブライアン・サリバン氏、レブトルピクの乳がんハザード比は過去最低水準と語る 上市は10万ドル患者2件の治験費用を賄う必要 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94VDliMUZSQTRrMmNVUmVKTFVtNktqSEVIdHkzM0YtX3V2bm5vcmdMSmNvVlZRWGRCWHc3VEtQckdvRzFEUWU4b29OWXZ0RzdRcmFoVXpKUTloQQ?oc=5",
+      "date": "2026-12-01",
+      "meta": {
+        "publisher": "BigGo ファイナンス",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.86
+      },
+      "category": {
+        "type": "choice",
+        "choice": "trial_result",
+        "confidence": 0.35,
+        "probabilities": {
+          "approval_jp": 0.01,
+          "approval_us": 0.08,
+          "approval_eu": 0,
+          "filing": 0.02,
+          "trial_result": 0.42,
+          "trial_start": 0.02,
+          "guideline": 0,
+          "safety": 0.07,
+          "other": 0.38
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 0.89,
+        "confidence": 0.62,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.25,
+          "1": 0.62,
+          "2": 0.13,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.92,
+        "probabilities": {
+          "hr_pos": 0.02,
+          "her2_pos": 0.01,
+          "tnbc": 0.01,
+          "her2_low": 0.03,
+          "multiple": 0,
+          "unspecified": 0.93
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.96,
+        "probabilities": {
+          "early": 0.01,
+          "metastatic": 0.02,
+          "both": 0,
+          "unspecified": 0.97
+        }
+      }
+    },
+    "decision": "discard",
+    "priority": 0,
+    "reasons": [
+      "影響度が低い (impact 0.89)"
+    ],
+    "tags": {
+      "category": "trial_result",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1512,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:dab5b640a806c54e",
+      "source": "gnews",
+      "title": "四環医薬子会社の軒竹生物、2つの革新薬がマカオで承認取得 中国本土以外へ初進出",
+      "body": "四環医薬子会社の軒竹生物、2つの革新薬がマカオで承認取得 中国本土以外へ初進出 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1Z0xlYTRQTHJsR09NVWVhRnNUZzlGRkxrdG0tcWtiODMwaERJRGpGM0ppTExEWWNCQ1ExU3VjcnhOUEt4QThIcU8tdVVuMjh4d2xSTWRFTnN4bFNQWVZTT2V5WW0yVnBXRDlMMl94SV9rZHVM?oc=5",
+      "date": "2026-12-03",
+      "meta": {
+        "publisher": "BigGo ファイナンス",
+        "query": "乳がん 申請 承認 薬"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.36
+      },
+      "category": {
+        "type": "choice",
+        "choice": "other",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 1
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1,
+        "confidence": 0,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.35,
+          "1": 0.3,
+          "2": 0.35,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "hr_pos": 0,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0,
+          "multiple": 0,
+          "unspecified": 1
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 1
+        }
+      }
+    },
+    "decision": "review",
+    "priority": 0,
+    "reasons": [
+      "関連性が不確実 (relevant 0.36)"
+    ],
+    "tags": {
+      "category": "other",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1458,
+      "output_tokens": 237
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:22e1f3f1dd9d9886",
+      "source": "gnews",
+      "title": "乳がん治療に「切らない」選択肢、凍結療法の臨床試験で再発ゼロ",
+      "body": "乳がん治療に「切らない」選択肢、凍結療法の臨床試験で再発ゼロ &nbsp;&nbsp; ニューズウィーク日本版",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Vd2E0LXA4WndqeldzaTVPekxSMUtjUTdZTHVPT0UtT2JSVjMtTHZtOEsydnVueVJwWkpIbndrc19jVmxPQnFHaGxEeUh2aWZCZ0JHWXEwUlNDaTNyaUZTN0dwMkItOWM?oc=5",
+      "date": "2026-12-08",
+      "meta": {
+        "publisher": "ニューズウィーク日本版",
+        "query": "乳がん 臨床試験 結果"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.07
+      },
+      "category": {
+        "type": "choice",
+        "choice": "trial_result",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 1,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.19,
+        "confidence": 0.74,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.03,
+          "1": 0.76,
+          "2": 0.19,
+          "3": 0.02
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "hr_pos": 0,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0,
+          "multiple": 0,
+          "unspecified": 1
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.8,
+        "probabilities": {
+          "early": 0.15,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 0.85
+        }
+      }
+    },
+    "decision": "discard",
+    "priority": 0,
+    "reasons": [
+      "乳がん薬物療法に非該当 (relevant 0.07)"
+    ],
+    "tags": {
+      "category": "trial_result",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1449,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:050629559383e60b",
+      "source": "gnews",
+      "title": "セルトリオン、乳がん薬「ハージュマ」皮下注の第1相臨床試験結果を初公開",
+      "body": "セルトリオン、乳がん薬「ハージュマ」皮下注の第1相臨床試験結果を初公開 &nbsp;&nbsp; 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ0lBYkxkT3ktM0J6b253MHlCN1p1WWZRUzBhTmUtT0lMUkVUdkc1V3pEZkxVSkhyUldDVmMzQ091R0hSeHVOU0NsaTVyaTl3MU45Ym04TEQ2TWc1RlpIV0pxWWVpbllHZjZLaWNvZ1Z2Z0owS1NDbWxya2lpMnI4dA?oc=5",
+      "date": "2026-12-07",
+      "meta": {
+        "publisher": "조선일보",
+        "query": "乳がん 臨床試験 結果"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.97
+      },
+      "category": {
+        "type": "choice",
+        "choice": "trial_result",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 1,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 0.99,
+        "confidence": 0.98,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.01,
+          "1": 0.98,
+          "2": 0.01,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.87,
+        "probabilities": {
+          "hr_pos": 0.01,
+          "her2_pos": 0.08,
+          "tnbc": 0,
+          "her2_low": 0.02,
+          "multiple": 0,
+          "unspecified": 0.89
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 1
+        }
+      }
+    },
+    "decision": "discard",
+    "priority": 0,
+    "reasons": [
+      "影響度が低い (impact 0.99)"
+    ],
+    "tags": {
+      "category": "trial_result",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1440,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:9f2beecdbfae960f",
+      "source": "gnews",
+      "title": "薬捷安康の乳がん新薬、第II相臨床試験の被験者登録完了 株価は寄り付きから8%超の急騰",
+      "body": "薬捷安康の乳がん新薬、第II相臨床試験の被験者登録完了 株価は寄り付きから8%超の急騰 &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZnJTMTF5S1dNNDlkUDVvcFVsLVp6V1JTWV9yNTBrN3NnRk5oWURCYTBUR3o3ZVcySVE4VURXS0pTTUwtZWhQNExTNldwZ25hbXNrdHRWbllxLVRKdmpZZmhHTTVkV0tIX25OSFE4WHNyWG1Y?oc=5",
+      "date": "2026-12-03",
+      "meta": {
+        "publisher": "BigGo ファイナンス",
+        "query": "乳がん 臨床試験 結果"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.91
+      },
+      "category": {
+        "type": "choice",
+        "choice": "trial_start",
+        "confidence": 0.65,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 0.07,
+          "trial_start": 0.69,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0.24
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1,
+        "confidence": 0.98,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.01,
+          "1": 0.98,
+          "2": 0.01,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "hr_pos": 0,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0,
+          "multiple": 0,
+          "unspecified": 1
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 1
+        }
+      }
+    },
+    "decision": "review",
+    "priority": 1,
+    "reasons": [
+      "参考情報レベルの影響度 (impact 1.00)"
+    ],
+    "tags": {
+      "category": "trial_start",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1468,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:60cfd3a67335656e",
+      "source": "gnews",
+      "title": "セル​​トリオン、乳がん薬皮下注製剤の臨床結果公表",
+      "body": "セル​​トリオン、乳がん薬皮下注製剤の臨床結果公表 &nbsp;&nbsp; Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOGwxakh4MWtMcVh0YXRvXzUzTHBTb3p5cWJSTDUxU2xiQ2ZNWDhCamdiSjZwTU43Wmt0N2N6QWpPUWEwVURUZWpyUXJReExBMUJqcWU1bUhUU2ZNeW1MNmpOdzBwb3hhN0VSSmFLVUdUTGsycm9teEdPUmg0VXhfc9IBlAFBVV95cUxPNWNUWHlvMjFsS2JYdEUtX2dUN1Q0M0ROTUIwWmJjek9YQTE3Y0ZZcXlUMEJUQ0VwWE5lRTBTY1lMd1pKN0FaNXNzdlZGbFRtb1l3d1JrdWFwWnc2ZFItT3l1eXVRbkt2VVV5bGhDNjFzbXJuMFpIUk9zVmZtNGIyZHZLSy1LUnRhZ0huMERvR1BWOHdF?oc=5",
+      "date": "2026-12-07",
+      "meta": {
+        "publisher": "Chosunbiz",
+        "query": "乳がん 臨床試験 結果"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.95
+      },
+      "category": {
+        "type": "choice",
+        "choice": "trial_result",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 1,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.15,
+        "confidence": 0.65,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.1,
+          "1": 0.65,
+          "2": 0.25,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.95,
+        "probabilities": {
+          "hr_pos": 0.01,
+          "her2_pos": 0.02,
+          "tnbc": 0,
+          "her2_low": 0.01,
+          "multiple": 0,
+          "unspecified": 0.96
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 1
+        }
+      }
+    },
+    "decision": "review",
+    "priority": 1.15,
+    "reasons": [
+      "参考情報レベルの影響度 (impact 1.15)"
+    ],
+    "tags": {
+      "category": "trial_result",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1416,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  }
+]
