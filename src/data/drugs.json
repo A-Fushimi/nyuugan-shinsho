@@ -444,9 +444,9 @@
         "pop": "HR+/HER2- ESR1m MBC 2L+",
         "arm": "imlunestrant mono / imlunestrant + abemaciclib",
         "ctrl": "fulvestrant or exemestane（医師選択）",
-        "res": "ESR1m群 mPFS 5.5 vs 3.8m (HR 0.62)。アベマシクリブ併用: ESR1m群 mPFS 11.1 vs 5.5m（対imlunestrant単剤、探索的解析）",
+        "res": "ESR1m群 mPFS 5.5 vs 3.8m (HR 0.62)。アベマシクリブ併用: ESR1m群 mPFS 11.1 vs 5.5m（対imlunestrant単剤、探索的解析）。最終OS（ESR1m群、単剤）: 34.4 vs 23.2m (HR 0.65、nominal)",
         "st": "pos",
-        "pr": "NEJM 2025",
+        "pr": "NEJM 2025 / SABCS 2026（最終OS）",
         "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2410858"
       },
       {
@@ -2044,6 +2044,17 @@
         "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2200674"
       },
       {
+        "n": "SWOG S1418",
+        "ph": "III",
+        "pop": "TNBC 術前化学療法後の残存病変（術前IOなし）",
+        "arm": "術後 pembrolizumab 1年",
+        "ctrl": "経過観察",
+        "res": "iDFSの有意な改善なし（全体 HR 0.92／PD-L1陽性 HR 約0.80、有意水準未達）",
+        "st": "neg",
+        "pr": "SABCS 2026",
+        "url": "https://www.onclive.com/view/adjuvant-pembrolizumab-does-not-significantly-improve-idfs-in-tnbc-with-residual-disease"
+      },
+      {
         "n": "KEYNOTE-756",
         "ph": "III",
         "pop": "HR+/HER2- 高リスク早期乳がん（Grade 3）周術期",
@@ -2238,9 +2249,9 @@
         "arm": "sacituzumab govitecan",
         "ctrl": "ICC (capecitabine/paclitaxel/nab-paclitaxel)",
         "ep": "PFS (BICR)",
-        "res": "mPFS 8.3 vs 8.3m (HR 0.85, p=0.130)。主要EP未達",
+        "res": "mPFS 8.3 vs 8.3m (HR 0.85, p=0.130)。主要EP未達。SABCS 2026更新: OS 31.0 vs 27.1m (HR 0.88、有意差なし)",
         "st": "neg",
-        "pr": "SABCS 2025 GS1-09",
+        "pr": "SABCS 2025 GS1-09 / SABCS 2026",
         "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/sacituzumab-govitecan-hziy-led-to-similar-progression-free-survival-as-standard-of-care-for-certain-endocrine-therapy-refractory-advanced-breast-cancers/"
       },
       {
@@ -2720,13 +2731,13 @@
       {
         "n": "OptiTROP-Breast03",
         "ph": "III",
-        "pop": "TNBC 1L MBC（PD-L1陰性、またはPD-L1陽性で周術期IO後再発）",
+        "pop": "TNBC 1L MBC（PD-L1 CPS<10、または周術期にPD-(L)1阻害薬の治療歴あり）",
         "arm": "sac-TMT 単剤",
         "ctrl": "医師選択化学療法",
-        "res": "PFS主要評価項目達成（中間解析）。OS未成熟",
+        "res": "mPFS 12.1 vs 6.0m (HR 0.41)。OS HR 0.66（未成熟）",
         "st": "pos",
-        "pr": "Kelun-Biotech 2026/5/21",
-        "url": "https://www.biospace.com/press-releases/kelun-biotech-announces-phase-iii-trial-of-sacituzumab-tirumotecan-sac-tmt-versus-chemotherapy-as-first-line-treatment-for-advanced-tnbc-met-primary-endpoint-of-pfs"
+        "pr": "SABCS 2026 / NEJM 2026",
+        "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/"
       },
       {
         "n": "TroFuse-011",
