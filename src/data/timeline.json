@@ -651,14 +651,14 @@
     "ep": "pCR（ypT0/is ypN0）",
     "ep2": "EFS, OS, 安全性",
     "st": "pos",
-    "fpi": null,
+    "fpi": 2021.75,
     "lpi": null,
     "readout": 2025.8,
     "nct": "NCT05113251",
     "note": "ESMO 2025。FDA承認 2026/5/15（DB-05と同時）。EU・日本は未承認",
-    "pcd": null,
-    "scd": null,
-    "enrollment": null,
+    "pcd": "2025-03",
+    "scd": "2027-04",
+    "enrollment": "ACTIVE_NOT_RECRUITING",
     "enrollmentTarget": 927,
     "primaryEndpoint": "pCR",
     "regulatory": {
@@ -1513,16 +1513,18 @@
     "res": "iDFSの有意な改善なし（全体 HR 0.92／PD-L1陽性 HR 約0.80、事前規定の有意水準未達）",
     "res2": "主要評価項目未達のためOS等は正式検定せず",
     "st": "neg",
-    "fpi": null,
+    "fpi": 2017,
     "lpi": null,
     "readout": 2026.95,
     "nct": "NCT02954874",
     "note": "SWOG/NRG BR006の公的Ph III（1,108例）。SABCS 2026 General Session 1。術前に免疫療法を使わず術後のみ追加する戦略は支持されず。KEYNOTE-522（術前から併用）の標準治療は変わらない",
     "resultUrl": "https://www.onclive.com/view/adjuvant-pembrolizumab-does-not-significantly-improve-idfs-in-tnbc-with-residual-disease",
     "resultRef": "SABCS 2026",
-    "enrollment": null,
-    "enrollmentTarget": null,
-    "primaryEndpoint": "iDFS"
+    "enrollment": "ACTIVE_NOT_RECRUITING",
+    "enrollmentTarget": 1195,
+    "primaryEndpoint": "iDFS",
+    "pcd": "2026-08",
+    "scd": "2027-08"
   },
   {
     "drug": "iza-bren",
@@ -1837,7 +1839,7 @@
   {
     "ph": "III",
     "sub": "HER2+",
-    "enrollment": null,
+    "enrollment": "ACTIVE_NOT_RECRUITING",
     "drug": "trastuzumab rezetecan",
     "trial": "HORIZON-Breast07",
     "pop": "HER2+ 転移・再発 1次治療",
@@ -1855,8 +1857,10 @@
     "resultRef": "SABCS 2026",
     "enrollmentTarget": 868,
     "primaryEndpoint": "PFS",
-    "fpi": null,
-    "lpi": null
+    "fpi": 2023.833,
+    "lpi": null,
+    "pcd": "2026-07",
+    "scd": "2032-10"
   },
   {
     "ph": "III",
