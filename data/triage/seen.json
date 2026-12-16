@@ -2554,5 +2554,45 @@
   "gnews:60cfd3a67335656e": {
     "decision": "review",
     "date": "2026-12-09"
+  },
+  "gnews:2bfca5831b7e42e8": {
+    "decision": "review",
+    "date": "2026-12-16"
+  },
+  "gnews:c87f7b8d4a98c995": {
+    "decision": "accept",
+    "date": "2026-12-16"
+  },
+  "gnews:7e7ce6aa6b010590": {
+    "decision": "accept",
+    "date": "2026-12-16"
+  },
+  "gnews:be75b32154ecd3f3": {
+    "decision": "review",
+    "date": "2026-12-16"
+  },
+  "gnews:525ccc5c56d84b2c": {
+    "decision": "accept",
+    "date": "2026-12-16"
+  },
+  "gnews:55f11740a3f1ccb9": {
+    "decision": "accept",
+    "date": "2026-12-16"
+  },
+  "gnews:e3d601779582b40e": {
+    "decision": "discard",
+    "date": "2026-12-16"
+  },
+  "gnews:ff225bb2579560b5": {
+    "decision": "accept",
+    "date": "2026-12-16"
+  },
+  "gnews:059a26a238aea9d3": {
+    "decision": "review",
+    "date": "2026-12-16"
+  },
+  "gnews:824ef34ca6000223": {
+    "decision": "review",
+    "date": "2026-12-16"
   }
 }

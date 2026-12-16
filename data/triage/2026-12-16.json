@@ -1,0 +1,932 @@
+[
+  {
+    "item": {
+      "id": "gnews:2bfca5831b7e42e8",
+      "source": "gnews",
+      "title": "リレーが上昇 乳がん治療薬候補の迅速承認に道筋＝米国株個別",
+      "body": "リレーが上昇 乳がん治療薬候補の迅速承認に道筋＝米国株個別 &nbsp;&nbsp; みんかぶ FX/為替",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE42TkJSUGprWk5XZHVmT0JRa0VhZFhoM3EyYUk3OU9BNVRoY0puNzdJLXpPT2YwLWtEYkF6bEZwVnFUdGRCLTY4Rg?oc=5",
+      "date": "2026-12-15",
+      "meta": {
+        "publisher": "みんかぶ FX/為替",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.82
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_us",
+        "confidence": 0.84,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0.86,
+          "approval_eu": 0,
+          "filing": 0.11,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0.03
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.13,
+        "confidence": 0.5,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.19,
+          "1": 0.5,
+          "2": 0.31,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "hr_pos": 0,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0,
+          "multiple": 0,
+          "unspecified": 1
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 1
+        }
+      }
+    },
+    "decision": "review",
+    "priority": 1.13,
+    "reasons": [
+      "参考情報レベルの影響度 (impact 1.13)"
+    ],
+    "tags": {
+      "category": "approval_us",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1431,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:c87f7b8d4a98c995",
+      "source": "gnews",
+      "title": "初期乳がん患者向け新薬、米国で承認…巨大市場を狙う（朝鮮日報日本語版）",
+      "body": "初期乳がん患者向け新薬、米国で承認…巨大市場を狙う（朝鮮日報日本語版） &nbsp;&nbsp; Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01Z1dXLVIwNnZBb3dUN3hsRUFPa3MyR0tnREFWS1k0d3hzMmZXQjZGcUJhdmJDQ3FRaVlBMk9WMllrdnAwOUZsUFlhVFBjOEdqRFNTR2VDNVVBRm9pZWhPMy1CZFp3LUVLaHhJZ0JpNVBYeVFhTm9WT0h4c2xBWDA?oc=5",
+      "date": "2026-12-14",
+      "meta": {
+        "publisher": "Yahoo!ニュース",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.95
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_us",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 1,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.97,
+        "confidence": 0.97,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.01,
+          "1": 0.01,
+          "2": 0.98,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.96,
+        "probabilities": {
+          "hr_pos": 0.02,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0.01,
+          "multiple": 0,
+          "unspecified": 0.97
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "early",
+        "confidence": 0.97,
+        "probabilities": {
+          "early": 0.98,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 0.02
+        }
+      }
+    },
+    "decision": "accept",
+    "priority": 1.97,
+    "reasons": [
+      "影響度が高い (impact 1.97)"
+    ],
+    "tags": {
+      "category": "approval_us",
+      "subtype": "unspecified",
+      "setting": "early"
+    },
+    "usage": {
+      "input_tokens": 1440,
+      "output_tokens": 236
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:7e7ce6aa6b010590",
+      "source": "gnews",
+      "title": "セルトリオンの乳がん薬皮下注製剤、欧州で承認勧告",
+      "body": "セルトリオンの乳がん薬皮下注製剤、欧州で承認勧告 &nbsp;&nbsp; Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYl9UTFlNZUhBY3Q2bnQ1MWk5YkxOdUtqSHdlcWVnek9LYkxuOEJsUG9UOHpCNHlSSFdPa1poMjhvbVE0T0hXWnFKLXFZNXR2dkxTWVVsQ3psMVdjXzV5dW5DMjJaYXRwTUdMZkpONUd6OUhwQkw4M3VnTFpUV3NXcdIBlAFBVV95cUxNQ3BDbmVIeEEweTBWa09BX0hkMmtDMFZBVnpjRUhqMDc1YW94U1dTdng2SWRlbTZoWjNFcGNiOE1lRGRPM0JVcF9rejZTQWFPaTJocDNSZzJyMEtCQVdZc2JvNFFRenkxRXNfS0N2cHhHaWQxblZtY0Z2UzlFc3RXRmxQUHg4c2pDUGxPVzZaOWxvMWtS?oc=5",
+      "date": "2026-12-13",
+      "meta": {
+        "publisher": "Chosunbiz",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.97
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_eu",
+        "confidence": 0.99,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0,
+          "approval_eu": 0.99,
+          "filing": 0.01,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.88,
+        "confidence": 0.88,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.02,
+          "1": 0.08,
+          "2": 0.9,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.84,
+        "probabilities": {
+          "hr_pos": 0.03,
+          "her2_pos": 0.06,
+          "tnbc": 0,
+          "her2_low": 0.04,
+          "multiple": 0,
+          "unspecified": 0.87
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.99,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0.01,
+          "both": 0,
+          "unspecified": 0.99
+        }
+      }
+    },
+    "decision": "accept",
+    "priority": 1.88,
+    "reasons": [
+      "影響度が高い (impact 1.88)"
+    ],
+    "tags": {
+      "category": "approval_eu",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1412,
+      "output_tokens": 239
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:be75b32154ecd3f3",
+      "source": "gnews",
+      "title": "韓国CelltrionのHerzuma皮下注、欧州CHMPが承認推奨 ECの最終承認のみ残る",
+      "body": "韓国CelltrionのHerzuma皮下注、欧州CHMPが承認推奨 ECの最終承認のみ残る &nbsp;&nbsp; BigGo ファイナンス",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9VSjJJMWV5NWVhdi1vblVidWxtZ0p6M2hUeWFHWEpSaThiYXVqS3locXdLb1dpNkhwWlYxemZqR20zcnFoTkVVbk1XZzg0QURfaVlKOEVPVXJwclk0c1FMV3pzd2pGN00tcXB0REthUHJ0QjZw?oc=5",
+      "date": "2026-12-14",
+      "meta": {
+        "publisher": "BigGo ファイナンス",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.88
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_eu",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0,
+          "approval_eu": 1,
+          "filing": 0,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.77,
+        "confidence": 0.77,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.06,
+          "1": 0.11,
+          "2": 0.83,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "her2_pos",
+        "confidence": 0.82,
+        "probabilities": {
+          "hr_pos": 0,
+          "her2_pos": 0.85,
+          "tnbc": 0,
+          "her2_low": 0,
+          "multiple": 0,
+          "unspecified": 0.15
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.97,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0,
+          "both": 0.02,
+          "unspecified": 0.98
+        }
+      }
+    },
+    "decision": "review",
+    "priority": 1.77,
+    "reasons": [
+      "参考情報レベルの影響度 (impact 1.77)"
+    ],
+    "tags": {
+      "category": "approval_eu",
+      "subtype": "her2_pos",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1438,
+      "output_tokens": 239
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:525ccc5c56d84b2c",
+      "source": "gnews",
+      "title": "初期乳がん患者向け新薬、米国で承認…巨大市場を狙う (朝鮮日報日本語版)",
+      "body": "初期乳がん患者向け新薬、米国で承認…巨大市場を狙う (朝鮮日報日本語版) &nbsp;&nbsp; Yahoo!ニュース",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORm5FdU1vdWYzYThqbHBjQXRMODRUUG5ydGhaYXhwZGxLRlR4OWlpdm44b0M2V1NTOG02NEY2cjFfZU1nZkM5UUlERFdiUjVBLWdkUjRsYzM2Z1FxRzlZTXJOT01oS3Q5UnE1R2VMb0JLY0dCRmFhbFVXN1hZeTctR18ydVhPcTViRkRkRGlB?oc=5",
+      "date": "2026-12-14",
+      "meta": {
+        "publisher": "Yahoo!ニュース",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.95
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_us",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 1,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.97,
+        "confidence": 0.97,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.01,
+          "1": 0.01,
+          "2": 0.98,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.98,
+        "probabilities": {
+          "hr_pos": 0.01,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0.01,
+          "multiple": 0,
+          "unspecified": 0.98
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "early",
+        "confidence": 0.97,
+        "probabilities": {
+          "early": 0.98,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 0.02
+        }
+      }
+    },
+    "decision": "accept",
+    "priority": 1.97,
+    "reasons": [
+      "影響度が高い (impact 1.97)"
+    ],
+    "tags": {
+      "category": "approval_us",
+      "subtype": "unspecified",
+      "setting": "early"
+    },
+    "usage": {
+      "input_tokens": 1440,
+      "output_tokens": 236
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:55f11740a3f1ccb9",
+      "source": "gnews",
+      "title": "初期乳がん患者向け新薬、米国で承認…巨大市場を狙う(1/2)",
+      "body": "初期乳がん患者向け新薬、米国で承認…巨大市場を狙う(1/2) &nbsp;&nbsp; 朝鮮日報",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tUVJQeUptaGVUeHE3Y0dUWmRncmJKT2xLZzR3eldBX2M1Z3FhaENDNTF0NnUycV9BRjZ5eXFEQkd4U0RXbExTbldmUHNobEhRQnBhMzRYcjNpOF93QnRpdnlpR2xkdldIR1ZXRVE5VTl2LWZKc2Nj?oc=5",
+      "date": "2026-12-11",
+      "meta": {
+        "publisher": "朝鮮日報",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.95
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_us",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 1,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.96,
+        "confidence": 0.96,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.01,
+          "1": 0.02,
+          "2": 0.97,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.96,
+        "probabilities": {
+          "hr_pos": 0.02,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0.01,
+          "multiple": 0,
+          "unspecified": 0.97
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "early",
+        "confidence": 0.99,
+        "probabilities": {
+          "early": 0.99,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 0.01
+        }
+      }
+    },
+    "decision": "accept",
+    "priority": 1.96,
+    "reasons": [
+      "影響度が高い (impact 1.96)"
+    ],
+    "tags": {
+      "category": "approval_us",
+      "subtype": "unspecified",
+      "setting": "early"
+    },
+    "usage": {
+      "input_tokens": 1427,
+      "output_tokens": 236
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:e3d601779582b40e",
+      "source": "gnews",
+      "title": "Lunit、乳がんリスク予測AIで米FDA承認に再挑戦",
+      "body": "Lunit、乳がんリスク予測AIで米FDA承認に再挑戦 &nbsp;&nbsp; 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9tRjJCQjBWc3Z6Q29MUm9wQUp5dmYxUHktQlh5OVhlUUo4VldIQVlwejZYWXl3dkRfSTZ3dzNKbVZNbE40dnY4VWFuOA?oc=5",
+      "date": "2026-12-10",
+      "meta": {
+        "publisher": "매일경제",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.07
+      },
+      "category": {
+        "type": "choice",
+        "choice": "filing",
+        "confidence": 0.61,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0.33,
+          "approval_eu": 0,
+          "filing": 0.65,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0.02
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.29,
+        "confidence": 0.51,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.1,
+          "1": 0.51,
+          "2": 0.39,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "hr_pos": 0,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0,
+          "multiple": 0,
+          "unspecified": 1
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 1
+        }
+      }
+    },
+    "decision": "discard",
+    "priority": 0,
+    "reasons": [
+      "乳がん薬物療法に非該当 (relevant 0.07)"
+    ],
+    "tags": {
+      "category": "filing",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1404,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:ff225bb2579560b5",
+      "source": "gnews",
+      "title": "米国FDA、ロシュ社の進行性乳がん経口治療薬を承認",
+      "body": "米国FDA、ロシュ社の進行性乳がん経口治療薬を承認 &nbsp;&nbsp; TradingView",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1kM1pNZ0JjMl9KakRYLThRQVpVNE9xM3NrMUswREhFY3Z3Y2U1eENST0NGUnVXa3dYY2ZWWDVKTFU3VmUyZkJUYVN4Rk9kVGR2WUxLYXNxVTRWbEV5NWdGSFJ0eWJnLVYzVU5FR3hVYnVxVE5Uc1dV?oc=5",
+      "date": "2026-11-16",
+      "meta": {
+        "publisher": "TradingView",
+        "query": "乳がん 承認"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.97
+      },
+      "category": {
+        "type": "choice",
+        "choice": "approval_us",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 1,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 0,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1.98,
+        "confidence": 0.97,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.01,
+          "1": 0.01,
+          "2": 0.98,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.96,
+        "probabilities": {
+          "hr_pos": 0.01,
+          "her2_pos": 0.01,
+          "tnbc": 0,
+          "her2_low": 0.01,
+          "multiple": 0,
+          "unspecified": 0.97
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "metastatic",
+        "confidence": 0.99,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0.99,
+          "both": 0,
+          "unspecified": 0.01
+        }
+      }
+    },
+    "decision": "accept",
+    "priority": 1.98,
+    "reasons": [
+      "影響度が高い (impact 1.98)"
+    ],
+    "tags": {
+      "category": "approval_us",
+      "subtype": "unspecified",
+      "setting": "metastatic"
+    },
+    "usage": {
+      "input_tokens": 1408,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:059a26a238aea9d3",
+      "source": "gnews",
+      "title": "ABL Bioの乳がん新薬、初期試験で8人中7人の腫瘍縮小",
+      "body": "ABL Bioの乳がん新薬、初期試験で8人中7人の腫瘍縮小 &nbsp;&nbsp; Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRjlFcGh1VWxQYmpjajZJZi1GN1M5Sy1BbUZud2t6WlBrbFRKWTQ3NGxYSWVRblctS2Y1ZkZ0d1dkYW5SM3ZVZUJNZUlDN2MyU1lRYnczX2pHWDBZYXpXdzNCVHFBU1Y0c2lCWTVRYjV4b0lRUXlrWjRHZGU3Tmg2Y9IBlAFBVV95cUxPeTI0dzBJMzdaU2dnUW84MTVOcG4tQjAwUWlleWNYRHZ5MnpqSzcwNzJZblFJZ2xCeTB1ZFJqYTJMcUxzM1NRNi1ZemppTTZ3WDMxYVU2MjVMemQyWGpqRGZLQWxrNzZVRW8zZXBFdXRYSnNqclRUWjYtUWVvTjNMTEozQ21oR3E5aUxPMDJzMk5kOGZL?oc=5",
+      "date": "2026-12-14",
+      "meta": {
+        "publisher": "Chosunbiz",
+        "query": "乳がん 臨床試験 結果"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.98
+      },
+      "category": {
+        "type": "choice",
+        "choice": "trial_result",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 1,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 1,
+        "confidence": 0.98,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.01,
+          "1": 0.98,
+          "2": 0.01,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.98,
+        "probabilities": {
+          "hr_pos": 0,
+          "her2_pos": 0.01,
+          "tnbc": 0,
+          "her2_low": 0.01,
+          "multiple": 0,
+          "unspecified": 0.98
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 0.97,
+        "probabilities": {
+          "early": 0,
+          "metastatic": 0.02,
+          "both": 0,
+          "unspecified": 0.98
+        }
+      }
+    },
+    "decision": "review",
+    "priority": 1,
+    "reasons": [
+      "参考情報レベルの影響度 (impact 1.00)"
+    ],
+    "tags": {
+      "category": "trial_result",
+      "subtype": "unspecified",
+      "setting": "unspecified"
+    },
+    "usage": {
+      "input_tokens": 1420,
+      "output_tokens": 238
+    },
+    "model": "jev-1.14.0"
+  },
+  {
+    "item": {
+      "id": "gnews:824ef34ca6000223",
+      "source": "gnews",
+      "title": "テックドクター、米国臨床腫瘍学会「ASCO 2026」でFitbit活用の早期乳がん研究をポスター発表｜術前化学療法×ウェアラブルの前向き観察研究",
+      "body": "テックドクター、米国臨床腫瘍学会「ASCO 2026」でFitbit活用の早期乳がん研究をポスター発表｜術前化学療法×ウェアラブルの前向き観察研究 &nbsp;&nbsp; スマートウォッチライフ",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCc3UtWVA5OTY2WkpuTEV0T21ReHl0Q0RWOEhwbERsb0ROd093VDAya3BYbEVVb3JDQzFfSHBIejN6Qkhnd3UtQlpaRjk?oc=5",
+      "date": "2026-11-19",
+      "meta": {
+        "publisher": "スマートウォッチライフ",
+        "query": "乳がん 臨床試験 結果"
+      },
+      "knownDrugs": []
+    },
+    "answers": {
+      "relevant": {
+        "type": "noul",
+        "noul": 0.37
+      },
+      "category": {
+        "type": "choice",
+        "choice": "trial_result",
+        "confidence": 1,
+        "probabilities": {
+          "approval_jp": 0,
+          "approval_us": 0,
+          "approval_eu": 0,
+          "filing": 0,
+          "trial_result": 1,
+          "trial_start": 0,
+          "guideline": 0,
+          "safety": 0,
+          "other": 0
+        }
+      },
+      "impact": {
+        "type": "score",
+        "score": 0.97,
+        "confidence": 0.97,
+        "legend": {
+          "0": "影響なし。情報としての価値もない",
+          "1": "参考情報。早期臨床試験の登録や、まだ実臨床に結びつかない基礎的な内容",
+          "2": "注目に値する。第III相試験の結果、海外での承認、日本での承認申請など",
+          "3": "実臨床を変える。日本での承認、標準治療を変える試験結果、ガイドライン改訂"
+        },
+        "probabilities": {
+          "0": 0.03,
+          "1": 0.97,
+          "2": 0,
+          "3": 0
+        }
+      },
+      "subtype": {
+        "type": "choice",
+        "choice": "unspecified",
+        "confidence": 1,
+        "probabilities": {
+          "hr_pos": 0,
+          "her2_pos": 0,
+          "tnbc": 0,
+          "her2_low": 0,
+          "multiple": 0,
+          "unspecified": 1
+        }
+      },
+      "setting": {
+        "type": "choice",
+        "choice": "early",
+        "confidence": 1,
+        "probabilities": {
+          "early": 1,
+          "metastatic": 0,
+          "both": 0,
+          "unspecified": 0
+        }
+      }
+    },
+    "decision": "review",
+    "priority": 0,
+    "reasons": [
+      "関連性が不確実 (relevant 0.37)"
+    ],
+    "tags": {
+      "category": "trial_result",
+      "subtype": "unspecified",
+      "setting": "early"
+    },
+    "usage": {
+      "input_tokens": 1523,
+      "output_tokens": 236
+    },
+    "model": "jev-1.14.0"
+  }
+]
