@@ -2027,10 +2027,10 @@
         "pop": "TNBC EBC周術期",
         "arm": "pembrolizumab + 化学療法 → pembrolizumab mono術後",
         "ctrl": "placebo + 化学療法 → placebo術後",
-        "res": "pCR 64.8% vs 51.2%, EFS HR 0.63",
+        "res": "pCR 64.8% vs 51.2%, EFS HR 0.63, 5年OS 86.6% vs 81.7% (HR 0.66)",
         "st": "pos",
-        "pr": "NEJM 2022",
-        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2112651"
+        "pr": "NEJM 2022（EFS）/ NEJM 2024（OS）",
+        "url": "https://doi.org/10.1056/NEJMoa2409932"
       },
       {
         "n": "KN-355",
@@ -2041,7 +2041,7 @@
         "res": "mOS 23.0 vs 16.1m (HR 0.73)",
         "st": "pos",
         "pr": "NEJM 2022",
-        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2200674"
+        "url": "https://doi.org/10.1056/NEJMoa2202809"
       },
       {
         "n": "SWOG S1418",
