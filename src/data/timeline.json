@@ -1539,7 +1539,7 @@
     "res": "pCR 64.8% vs 51.2%（初回解析）。EFS HR 0.63（5年EFS 81.2% vs 72.2%）",
     "res2": "5年OS 86.6% vs 81.7%（HR 0.66、P=0.002、NEJM 2024）",
     "st": "pos",
-    "fpi": 2017.25,
+    "fpi": 2017.167,
     "readout": 2020.1,
     "nct": "NCT03036488",
     "note": "1,174例（日本人76例を含む）。術前から免疫療法を化学療法に併用し術後も継続する戦略で、pCR・EFS・OSのすべてを改善。米国承認 2021/7/26、日本承認 2022/9/26（ホルモン受容体陰性かつHER2陰性で再発高リスクの乳癌の術前・術後薬物療法）。現在の早期TNBC標準治療",
@@ -1547,7 +1547,10 @@
     "resultRef": "NEJM 2024（OS）",
     "enrollmentTarget": 1174,
     "primaryEndpoint": "pCR, EFS",
-    "regulatory": null
+    "regulatory": null,
+    "enrollment": "COMPLETED",
+    "pcd": "2025-10",
+    "scd": "2025-10"
   },
   {
     "drug": "pembrolizumab",
@@ -1568,9 +1571,12 @@
     "note": "847例（2:1割付）。PD-L1陽性（CPS≥10）の転移・再発TNBCで免疫療法の併用がOSを延長することを示した試験。米国は2020/11に迅速承認、2021/7に正式承認。日本・EUでも承認済。PD-L1検査（22C3、CPS）で対象を選ぶ",
     "resultUrl": "https://doi.org/10.1056/NEJMoa2202809",
     "resultRef": "NEJM 2022（OS）",
-    "enrollmentTarget": 847,
+    "enrollmentTarget": 882,
     "primaryEndpoint": "PFS, OS",
-    "regulatory": null
+    "regulatory": null,
+    "enrollment": "COMPLETED",
+    "pcd": "2021-06",
+    "scd": "2023-10"
   },
   {
     "drug": "avelumab",
@@ -1585,14 +1591,17 @@
     "res": "3年DFS 68.3% vs 63.2%（HR 0.81、P=0.172）。主要EP未達",
     "res2": "3年OS 84.8% vs 76.3%（HR 0.66、95%CI 0.45-0.97、記述的解析）",
     "st": "neg",
-    "fpi": 2016.75,
+    "fpi": 2016.417,
     "readout": 2024.4,
     "nct": "NCT02926196",
     "note": "イタリア中心の研究者主導Ph III（477例）。ASCO 2024で発表、Ann Oncol 2025に論文化。術後のみのPD-L1阻害薬追加はDFSを有意に改善せず（OSの差は仮説生成的）。日米欧とも本適応は未承認。SWOG S1418と同様、術前から併用するKEYNOTE-522が標準",
     "resultRef": "Ann Oncol 2025",
-    "enrollmentTarget": 477,
+    "enrollmentTarget": 474,
     "primaryEndpoint": "DFS",
-    "regulatory": null
+    "regulatory": null,
+    "enrollment": "COMPLETED",
+    "pcd": "2024-06",
+    "scd": "2025-10"
   },
   {
     "drug": "iza-bren",
