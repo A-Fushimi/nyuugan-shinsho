@@ -72,7 +72,7 @@
           "alpelisib + fulvestrant",
           "inavolisib + palbociclib + fulvestrant（日本未承認）"
         ],
-        "note": "PIK3CA変異検査必須。inavolisibは中外製薬が日本開発中"
+        "note": "PIK3CA変異検査必須。inavolisibは中外製薬が2026/12/22に国内申請（条件付き承認制度）"
       },
       {
         "line": "ADC",
@@ -218,9 +218,10 @@
         "line": "1L（PD-L1陰性/IO不適）",
         "regimens": [
           "化学療法（anthracycline, taxane, eribulin等）",
-          "Dato-DXd（ダトロウェイ、TROPION-Breast02。2026/9/16日本承認）"
+          "Dato-DXd（ダトロウェイ、TROPION-Breast02。2026/9/16日本承認）",
+          "sacituzumab govitecan（トロデルビ、ASCENT-03。2026/12/18日本承認）"
         ],
-        "note": "IO不適のTNBC 1LでDato-DXdがOS延長（TB-02）し、2026/9に国内承認。SG単剤（ASCENT-03）は米国承認済・日本未承認"
+        "note": "IO不適のTNBC 1LでDato-DXdがOS延長（TB-02）し2026/9に国内承認。SG単剤（ASCENT-03）もPFSを延長し2026/12/18に国内承認"
       },
       {
         "line": "2L+",
@@ -229,7 +230,7 @@
           "T-DXd（エンハーツ）（HER2-low該当時）",
           "化学療法"
         ],
-        "note": "トロデルビ2024/3日本承認（TNBC）。HER2-low判定でT-DXd使用可"
+        "note": "トロデルビ2024/9日本承認（TNBC）。HER2-low判定でT-DXd使用可"
       },
       {
         "line": "gBRCA変異陽性",

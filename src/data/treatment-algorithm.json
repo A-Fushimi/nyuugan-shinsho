@@ -185,7 +185,7 @@
               },
               {
                 "name": "＋イナボリシブ（PIK3CA変異時）",
-                "detail": "PIK3CA変異: INAVO120（FDA承認済、日本開発中）",
+                "detail": "PIK3CA変異: INAVO120（FDA承認済、日本は2026/12/22申請）",
                 "standard": false,
                 "highlight": true
               }
@@ -592,6 +592,12 @@
                 "name": "化学療法（PD-L1−）",
                 "detail": "アンスラサイクリン/タキサン未使用→AC/EC→タキサン等",
                 "standard": true
+              },
+              {
+                "name": "TROP2-ADC（免疫療法が適応とならない場合）",
+                "detail": "Dato-DXd ダトロウェイ（TROPION-Breast02、2026/9国内承認）またはSac-Gov トロデルビ（ASCENT-03: mPFS 9.7 vs 6.9m、HR 0.62。2026/12/18国内承認）",
+                "standard": true,
+                "highlight": true
               }
             ]
           },
