@@ -876,8 +876,8 @@
       "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/itovebi"
     },
     "jp": {
-      "s": "dev",
-      "t": "中外製薬開発中。2026年以降申請見込み"
+      "s": "rev",
+      "t": "申請中 2026/12/22（中外製薬、条件付き承認制度。INAVO120・国内JO45849）"
     },
     "studies": [
       {
@@ -2184,7 +2184,7 @@
     },
     "jp": {
       "s": "ok",
-      "t": "承認済 TNBC（2024/9）+ HR+/HER2-（2026/3）。TNBC 1次治療の適応追加（2026/2・4申請、ASCENT-03/04）が2026/11/30 医薬品第二部会を通過、正式承認待ち",
+      "t": "承認済 TNBC（2024/9）+ HR+/HER2-（2026/3）+ 🆕 TNBC 1次治療・免疫療法が適応とならない患者への単剤（2026/12/18、ASCENT-03）。キイトルーダ併用（PD-L1陽性、ASCENT-04）は2026/4申請中",
       "url": "https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071544"
     },
     "studies": [
@@ -2226,9 +2226,10 @@
         "pop": "TNBC 1L MBC IO不適",
         "arm": "sac-gov mono",
         "ctrl": "化学療法",
-        "res": "PFS/OS有意改善",
+        "res": "mPFS 9.7 vs 6.9m (HR 0.62)。OSは主要解析時点で未成熟",
         "st": "pos",
-        "pr": "2025"
+        "pr": "NEJM 2025",
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511734"
       },
       {
         "n": "ASCENT-05",

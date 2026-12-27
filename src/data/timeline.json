@@ -424,7 +424,7 @@
     "lpi": 2022.2,
     "readout": 2024,
     "nct": "NCT04191499",
-    "note": "NEJM 2024。FDA承認済",
+    "note": "NEJM 2024。FDA承認済。🇯🇵 2026/12/22 国内申請（条件付き承認制度）",
     "resultUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2404625",
     "resultRef": "NEJM 2024",
     "pcd": "2023-09",
@@ -440,7 +440,7 @@
         "approval": "2024-10-18"
       },
       "pmda": {
-        "submission": null,
+        "submission": "2026-12-22",
         "approval": null
       },
       "ema": {
@@ -549,6 +549,82 @@
       "pmda": {
         "submission": null,
         "approval": "2026-09-16"
+      },
+      "ema": {
+        "submission": null,
+        "approval": null
+      }
+    }
+  },
+  {
+    "drug": "T-DXd",
+    "trial": "DB-03",
+    "ph": "III",
+    "sub": "HER2+",
+    "pop": "トラスツズマブ＋タキサン治療歴のあるHER2+ MBC（2次治療）",
+    "arm": "T-DXd 5.4mg/kg",
+    "ctrl": "T-DM1",
+    "ep": "PFS（BICR）",
+    "ep2": "OS, ORR",
+    "res": "mPFS 28.8 vs 6.8ヶ月（HR 0.33）",
+    "res2": "長期解析でmOS 52.6 vs 42.7ヶ月（HR 0.73）",
+    "st": "pos",
+    "fpi": 2018.6,
+    "readout": 2021.7,
+    "nct": "NCT03529110",
+    "note": "524例。T-DM1との直接比較でPFS・OSとも改善し、HER2陽性転移・再発乳がんの2次治療の標準をT-DM1からエンハーツへ置き換えた試験。米国は2022/5に2次治療で承認",
+    "resultUrl": "https://pubmed.ncbi.nlm.nih.gov/36495879/",
+    "resultRef": "Lancet 2023（OS中間解析）／Nat Med 2024（長期解析）",
+    "enrollmentTarget": 524,
+    "primaryEndpoint": "PFS",
+    "regulatory": {
+      "fda": {
+        "submission": null,
+        "pdufa": null,
+        "adcom": null,
+        "approval": "2022-05"
+      },
+      "pmda": {
+        "submission": null,
+        "approval": null
+      },
+      "ema": {
+        "submission": null,
+        "approval": null
+      }
+    }
+  },
+  {
+    "drug": "T-DXd",
+    "trial": "DB-04",
+    "ph": "III",
+    "sub": "HER2-low",
+    "pop": "化学療法歴のあるHER2低発現（IHC 1+または2+/ISH陰性）MBC",
+    "arm": "T-DXd 5.4mg/kg",
+    "ctrl": "医師選択化学療法",
+    "ep": "PFS（BICR、HR+集団）",
+    "ep2": "全体集団のPFS, OS",
+    "res": "全体: mPFS 9.9 vs 5.1ヶ月（HR 0.50）、mOS 23.4 vs 16.8ヶ月（HR 0.64）",
+    "res2": "HR+集団: mPFS 10.1 vs 5.4ヶ月、mOS 23.9 vs 17.5ヶ月",
+    "st": "pos",
+    "fpi": 2018.9,
+    "readout": 2022.4,
+    "nct": "NCT03734029",
+    "note": "557例。「HER2低発現」という新しい治療対象を確立した試験。米国2022/8/5承認、🇯🇵 2023/3/27 国内承認（化学療法歴のあるHER2低発現の手術不能又は再発乳癌）",
+    "resultUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2203690",
+    "resultRef": "NEJM 2022",
+    "enrollmentTarget": 557,
+    "primaryEndpoint": "PFS",
+    "regulatory": {
+      "fda": {
+        "submission": null,
+        "pdufa": null,
+        "adcom": null,
+        "approval": "2022-08-05"
+      },
+      "pmda": {
+        "submission": "2022-06",
+        "approval": "2023-03-27"
       },
       "ema": {
         "submission": null,
@@ -886,14 +962,14 @@
     "ctrl": "医師選択化学療法",
     "ep": "PFS（IRC）, OS",
     "ep2": "ORR, DoR",
-    "res": "PFS/OS有意改善",
-    "res2": "",
+    "res": "mPFS 9.7 vs 6.9ヶ月（HR 0.62、p<0.0001）",
+    "res2": "OSは主要解析時点で未成熟",
     "st": "pos",
     "fpi": 2022.5,
     "lpi": 2026.1,
     "readout": 2025.5,
     "nct": "NCT05382299",
-    "note": "SG mono vs chemo",
+    "note": "免疫療法（PD-1/PD-L1阻害薬）が適応とならない転移・再発TNBCの1次治療。米国2026/6、EU 2026/6承認。🇯🇵 2026/12/18 国内承認（2026/2/13申請）",
     "resultUrl": "https://www.nejm.org/doi/full/10.1056/NEJMoa2511734",
     "resultRef": "NEJM 2025",
     "pcd": "2028-07",
@@ -901,7 +977,22 @@
     "enrollment": "ACTIVE_NOT_RECRUITING",
     "enrollmentTarget": 623,
     "primaryEndpoint": "PFS",
-    "regulatory": null
+    "regulatory": {
+      "fda": {
+        "submission": null,
+        "pdufa": null,
+        "adcom": null,
+        "approval": "2026-06-24"
+      },
+      "pmda": {
+        "submission": "2026-02-13",
+        "approval": "2026-12-18"
+      },
+      "ema": {
+        "submission": null,
+        "approval": null
+      }
+    }
   },
   {
     "drug": "Sac-TMT",

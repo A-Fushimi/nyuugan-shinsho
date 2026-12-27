@@ -56,11 +56,19 @@
     "color": "#2563eb"
   },
   {
+    "cat": "new",
+    "name": "トロデルビ（sacituzumab govitecan）",
+    "generic": "sacituzumab govitecan",
+    "sub": "TNBC 1L MBC（免疫療法が適応とならない患者、単剤）",
+    "status": "🆕 2026/12/18 承認（ASCENT-03、2026/2/13申請）",
+    "color": "#16a34a"
+  },
+  {
     "cat": "expansion",
     "name": "トロデルビ（sacituzumab govitecan）",
     "generic": "sacituzumab govitecan",
-    "sub": "TNBC 1L MBC（IO不適：単剤／PD-L1陽性：キイトルーダ併用）",
-    "status": "🆕 2026/11/30 医薬品第二部会を通過（2026/2・4申請、ASCENT-03/04）。正式承認待ち",
+    "sub": "TNBC 1L MBC（PD-L1陽性、キイトルーダ併用）",
+    "status": "2026/4 申請中（ASCENT-04）。12/18の承認は免疫療法が適応とならない患者への単剤のみ",
     "color": "#2563eb"
   },
   {
@@ -99,8 +107,8 @@
     "cat": "development",
     "name": "イナボリシブ（inavolisib）",
     "generic": "inavolisib",
-    "sub": "HR+/HER2- PIK3CAm MBC 1L",
-    "status": "FDA承認済（2024/10）。中外製薬が国内開発中",
+    "sub": "HR+/HER2- PIK3CAm 手術不能・再発乳癌",
+    "status": "🆕 2026/12/22 申請（中外製薬、条件付き承認制度。INAVO120・国内第I/II相JO45849）。米国2024/10・EU承認済",
     "color": "#eab308"
   },
   {
