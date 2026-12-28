@@ -1,5 +1,13 @@
 [
   {
+    "ver": "auto",
+    "date": "2026-12-28",
+    "type": "auto",
+    "items": [
+      "試験ステータス自動更新（2件変更: DB-03: enrollment: ? → COMPLETED、DB-04: enrollment: ? → COMPLETED）"
+    ]
+  },
+  {
     "ver": "4.2",
     "date": "2026-12-27",
     "type": "minor",

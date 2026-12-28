@@ -592,7 +592,10 @@
         "submission": null,
         "approval": null
       }
-    }
+    },
+    "enrollment": "COMPLETED",
+    "pcd": "2021-05",
+    "scd": "2026-08"
   },
   {
     "drug": "T-DXd",
@@ -630,7 +633,10 @@
         "submission": null,
         "approval": null
       }
-    }
+    },
+    "enrollment": "COMPLETED",
+    "pcd": "2022-01",
+    "scd": "2026-05"
   },
   {
     "drug": "T-DXd",
